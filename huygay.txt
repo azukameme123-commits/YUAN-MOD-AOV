@@ -1,1 +1,8 @@
-
+strContent = File mod được hoàn thành bởi\n<color=#C084FC>@NGC_6503</color>\n<color=#FFD54F>Dùng file bị leak bị lỗi mạng vui lòng không phàn nàn!</color>\n<color=#66E58A>Các file mua yêu cầu liên hệ chủ mod qua nút "Liên hệ"!</color>\n<color=#64B5F6>Các bản free sẽ được đăng tải lên kênh YTB:NGC_6503 hoặc Tiktok:@ngc._.6503</color>
+hasCancelBtn = true
+onConfirm = https://zalo.me/g/cdsnmnsjjxzozn6p5p2y
+onCancel = https://zalo.me/g/cdsnmnsjjxzozn6p5p2y
+confirmStr = Join Group
+cancelStr = <color=#FF5252>Liên Hệ</color>
+titleStr = <color=#C084FC>NGC_6503</color>
+isShowCloseBtn = true
